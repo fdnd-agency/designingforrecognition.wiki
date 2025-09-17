@@ -1,4 +1,4 @@
-# City Values Lab 
+# City Values Exchange 
 Opdrachtgever: Lectoraat Human Values for Smarter Cities
 Project: Human Value for Smarter Cities
 
