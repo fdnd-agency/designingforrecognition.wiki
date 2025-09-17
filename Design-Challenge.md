@@ -1,5 +1,5 @@
 # City Values Exchange 
-Opdrachtgever: Civic Urban Interaction Design 
+Opdrachtgever: Civic Urban Interaction Design  
 Project: Human Value for Smarter Cities
 
 > Designing ethical smart city-applications: how to move beyond the manifesto?
