@@ -1,4 +1,4 @@
-# Ideeënbibliotheek 
+# City Values Lab 
 Opdrachtgever: Lectoraat Human Values for Smarter Cities
 Project: Human Value for Smarter Cities
 
