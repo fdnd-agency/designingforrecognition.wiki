@@ -12,8 +12,11 @@ Dit vierjarige project heeft als doel deze professionals te helpen een geïntegr
 
 
 ## Resources
-[Design](...)  
-[Content](...)
+### Design
+https://humanvaluesforsmartercities.nl/
+
+### Content
+work in progress
 
 ## Studentenwerk
 
