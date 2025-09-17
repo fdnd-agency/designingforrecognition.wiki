@@ -1,5 +1,5 @@
 # City Values Exchange 
-Opdrachtgever: Lectoraat Human Values for Smarter Cities
+Opdrachtgever: Lectoraat Human Values for Smarter Cities  
 Project: Human Value for Smarter Cities
 
 > Designing ethical smart city-applications: how to move beyond the manifesto?
