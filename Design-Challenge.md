@@ -19,7 +19,7 @@ In het project ‘Human Values’ ontwikkelen we een reeks principes, ideeën en
 https://humanvaluesforsmartercities.nl/
 
 ### Content
-[Case studies]()
+[Case studies](https://github.com/fdnd-agency/cityvaluesexchange/blob/main/content/Ideeenbibliotheek_content.xlsx)
 
 ## Studentenwerk
 
