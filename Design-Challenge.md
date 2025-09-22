@@ -16,7 +16,7 @@ In het project ‘Human Values’ ontwikkelen we een reeks principes, ideeën en
 
 ## Resources
 ### Design
-https://humanvaluesforsmartercities.nl/
+https://civicinteractiondesign.com/
 
 ### Content
 [Case studies](https://github.com/fdnd-agency/cityvaluesexchange/blob/main/content/Ideeenbibliotheek_content.xlsx)
