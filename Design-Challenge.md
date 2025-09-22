@@ -1,4 +1,4 @@
-# City Values Exchange 
+# Designing for Recognition
 Opdrachtgever: Lectoraat Civic Interaction Design  
 Project: Human Value for Smarter Cities
 
@@ -27,21 +27,22 @@ https://civicinteractiondesign.com/
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
+| Angel |	[repository](...)  |	[live site](...) |
+| Oumaima |	[repository](...)  |	[live site](...) |
+| Roxy |	[repository](...)  |	[live site](...) |
+| Chama |	[repository](...)  |	[live site](...) |
+| Ke |	[repository](...)  |	[live site](...) |
+| Ayoub |	[repository](...)  |	[live site](...) |
+| Khouloud |	[repository](...)  |	[live site](...) |
 
 **Sprint 14: Lose Your Head**  
 
-|  |  |  | 
-| :--------------- | :--------------- | :--------------- |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
+* Viresh
+* Inez
+* Mikiyaz
+
+[repository](...)  
+[live site](...) 
 
  
 
