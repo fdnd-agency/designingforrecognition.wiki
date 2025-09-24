@@ -19,7 +19,8 @@ In het project ‘Human Values’ ontwikkelen we een reeks principes, ideeën en
 https://civicinteractiondesign.com/
 
 ### Content
-[Case studies](https://github.com/fdnd-agency/cityvaluesexchange/blob/main/content/Ideeenbibliotheek_content.xlsx)
+[Case studies](https://github.com/fdnd-agency/designingforrecognition/blob/main/content/Ideeenbibliotheek_content.xlsx)  
+[Slides sprint planning](https://github.com/fdnd-agency/designingforrecognition/blob/main/content/250903_FDND%20opdracht.pdf)
 
 ## Studentenwerk
 
