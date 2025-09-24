@@ -35,6 +35,7 @@ https://civicinteractiondesign.com/
 | Ke |	[repository](...)  |	[live site](...) |
 | Ayoub |	[repository](...)  |	[live site](...) |
 | Khouloud |	[repository](...)  |	[live site](...) |
+| Luka |	[repository](...)  |	[live site](...) |
 
 **Sprint 14: Lose Your Head**  
 
