@@ -33,7 +33,7 @@ https://civicinteractiondesign.com/
 | Roxy |	[repository](https://github.com/Rox-Codelabs/the-client-website)  |	[live site](https://rox-codelabs.github.io/the-client-website/) |
 | Chama |	[repository](...)  |	[live site](...) |
 | Ke |	[repository](https://github.com/KeBiemen/the-client-website)  |	[live site](https://kebiemen.github.io/the-client-website/) |
-| Ayoub |	[repository](...)  |	[live site](...) |
+| Ayoub |	[repository](https://github.com/Ayoubkh1/the-client-website)  |	[live site](...Design) |
 | Khouloud |	[repository](...)  |	[live site](...) |
 | Luka |	[repository](...)  |	[live site](...) |
 
