@@ -28,7 +28,7 @@ https://civicinteractiondesign.com/
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
-| Angel |	[repository](...)  |	[live site](...) |
+| Angel |	[repository](...)  |	[live site](...https://angelaaliyah12.github.io/the-client-website/) |
 | Oumaima |	[repository](...)  |	[live site](...) |
 | Roxy |	[repository](...)  |	[live site](...) |
 | Chama |	[repository](...)  |	[live site](...) |
