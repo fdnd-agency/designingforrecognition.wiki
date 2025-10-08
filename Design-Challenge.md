@@ -29,7 +29,7 @@ https://civicinteractiondesign.com/
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
 | Angel |	[repository](https://github.com/Angelaaliyah12/the-client-website)  |	[live site](https://angelaaliyah12.github.io/the-client-website/) |
-| Oumaima |	[repository](...)  |	[live site](...) |
+| Oumaima |	[repository](https://github.com/meemo99/the-client-website)  |	[live site](https://meemo99.github.io/the-client-website/) |
 | Roxy |	[repository](https://github.com/Rox-Codelabs/the-client-website)  |	[live site](https://rox-codelabs.github.io/the-client-website/) |
 | Chama |	[repository](...)  |	[live site](...) |
 | Ke |	[repository](https://github.com/KeBiemen/the-client-website)  |	[live site](https://kebiemen.github.io/the-client-website/) |
