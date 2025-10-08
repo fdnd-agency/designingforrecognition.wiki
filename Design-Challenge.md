@@ -34,7 +34,7 @@ https://civicinteractiondesign.com/
 | Chama |	[repository](...)  |	[live site](...) |
 | Ke |	[repository](https://github.com/KeBiemen/the-client-website)  |	[live site](https://kebiemen.github.io/the-client-website/) |
 | Ayoub |	[repository](https://github.com/Ayoubkh1/the-client-website)  |	[Design](...) |
-| Khouloud |	[repository](...)  |	[live site](...) |
+| Khouloud |	[repository](https://github.com/KhouAm/the-client-website)  |	[live site](https://khouam.github.io/the-client-website/) |
 | Luka |	[repository](...)  |	[live site](...) |
 
 **Sprint 14: Lose Your Head**  
