@@ -20,7 +20,8 @@ https://civicinteractiondesign.com/
 
 ### Content
 [Case studies](https://github.com/fdnd-agency/designingforrecognition/blob/main/content/Ideeenbibliotheek_content.xlsx)  
-[Slides sprint planning](https://github.com/fdnd-agency/designingforrecognition/blob/main/content/250903_FDND%20opdracht.pdf)
+[Slides sprint planning](https://github.com/fdnd-agency/designingforrecognition/blob/main/content/250903_FDND%20opdracht.pdf)  
+[Beeldmateriaal](https://github.com/fdnd-agency/designingforrecognition/blob/main/content/beeldmateriaal.zip)
 
 ## Studentenwerk
 
