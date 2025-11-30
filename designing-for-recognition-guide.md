@@ -57,7 +57,7 @@ You can use the original colors anywhere by referencing their custom property na
 You can see an example of how it’s used in practice in [this component](https://github.com/fdnd-agency/designingforrecognition/blob/dev/src/lib/components/ProjectCard.svelte).
 
 
-### Typography
+## Typography
 ### Headings
 We use the `Geomanist` font family.  
 For this font, we use the regular, bold, and italic styles.
@@ -72,7 +72,7 @@ For this font, we use the regular, bold, and italic styles.
 We use the `Geomanist` font family.  
 For this font, we use the regular, bold, and italic styles.
 
-#### Font Sizes
+### Font Sizes
 The font sizes are made responsive using `clamp()`:
 
 - **`--font-size-primary`**: 18px (not responsive)  
@@ -86,7 +86,7 @@ The font sizes are made responsive using `clamp()`:
 - **`--font-size-title-paragraph`**: 22px – 28px  
   - Used for paragraph titles on the details page.
 
-#### Font Weights
+### Font Weights
 There are only two options:
 
 - **`--font-weight-regular`**: 400 (default)  
@@ -94,9 +94,15 @@ There are only two options:
 - **`--font-weight-bold`**: 600  
   - Used for bold text.
 
-#### Font Style
+### Font Style
 To use the italic font in CSS, simply write:
 ```css
 font-style: italic;
+
+
+## Components
+
+## Routes
+
 
 
