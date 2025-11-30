@@ -57,4 +57,46 @@ You can use the original colors anywhere by referencing their custom property na
 You can see an example of how it’s used in practice in [this component](https://github.com/fdnd-agency/designingforrecognition/blob/dev/src/lib/components/ProjectCard.svelte).
 
 
-## Text
+### Typography
+### Headings
+We use the `Geomanist` font family.  
+For this font, we use the regular, bold, and italic styles.
+
+[Font-Regular.webm](https://github.com/user-attachments/assets/887dccea-dcd6-4e1c-8510-065d56efd9af)
+
+[Font-Bold.webm](https://github.com/user-attachments/assets/432b6274-99aa-4782-968c-20f1124008b0)
+
+[Font-Italic.webm](https://github.com/user-attachments/assets/ad260d2c-859a-46f0-ba82-9b26e9d9685a)
+
+#### Font Family
+We use the `Geomanist` font family.  
+For this font, we use the regular, bold, and italic styles.
+
+#### Font Sizes
+The font sizes are made responsive using `clamp()`:
+
+- **`--font-size-primary`**: 18px (not responsive)  
+  - Default font size for body text.
+- **`--font-size-title-page`**: 48px – 64px  
+  - Used for page titles.
+- **`--font-size-title-section`**: 36px – 48px  
+  - Used for section titles, e.g: filter section title or about section title.
+- **`--font-size-title-card`**: 32px – 36px  
+  - Used for project card titles.
+- **`--font-size-title-paragraph`**: 22px – 28px  
+  - Used for paragraph titles on the details page.
+
+#### Font Weights
+There are only two options:
+
+- **`--font-weight-regular`**: 400 (default)  
+  - Used for normal text, This one is used by default.
+- **`--font-weight-bold`**: 600  
+  - Used for bold text.
+
+#### Font Style
+To use the italic font in CSS, simply write:
+```css
+font-style: italic;
+
+
