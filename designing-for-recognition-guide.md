@@ -98,11 +98,90 @@ There are only two options:
 To use the italic font in CSS, simply write:
 ```css
 font-style: italic;
+```
 
 
-## Components
+## Components - Atomic Design
+In this project, we work with components following the principles of [Atomic Design](https://atomicdesign.bradfrost.com/chapter-2/).  
+We make use of **atoms**, **molecules**, and **organisms**.
+
+### Atoms
+Atoms are the smallest UI elements.  
+They cannot be broken down further without losing their function.
+
+Examples:
+- Buttons  
+- Icons  
+- Input fields  
+- Labels  
+- Color variables  
+- Font styles  
+
+### Molecules
+Molecules are groups of atoms working together as a single functional component.
+
+Examples:
+- Search bar (input + button)  
+- Form field (label + input + error text)  
+- Card header (title + icon)  
+
+### Organisms
+Organisms are more complex components made up of multiple molecules and atoms.  
+They form distinct sections of the interface.
+
+Examples:
+- Navigation bar  
+- Footer  
+- Project card  
+- Filter section  
+- Header section  
+
+
 
 ## Routes
+For this project, we use two routes:  
+- one for the **home page**,  
+- and one **dynamic route** for the details page.
+
+In all `+page.svelte` and `+layout.svelte` files, only components are loaded, no HTML is written directly.  
+The CSS in these files is only used for **layout purposes**, not for styling the components themselves.
 
 
+### How do I load components?
 
+All components are exported through `src/lib/index.js`.  
+This makes it easier to import them in any `+page.svelte` or `+layout.svelte` file.
+
+Example export:
+
+```js
+export { default as Logo } from './components/Logo.svelte';
+```
+Logo is the component name.
+We keep the exported name the same as the component’s filename (Logo.svelte) for consistency.
+
+### Component Naming Convention
+We use PascalCase (also known as UpperCamelCase) for Svelte components:  
+Component names always start with a capital letter.  
+Each new word also starts with a capital letter.
+
+Examples:
+- Logo
+- SponsorCarousel
+- ProjectCard
+
+### Importing Components
+To use a component inside a page or layout, import it in the <script> tag:  
+```JS
+import { Logo, SponsorCarousel } from '$lib';
+```
+You can import multiple components on one line by separating them with commas.
+This keeps imports clean and avoids repeating $lib in multiple import statements.
+
+### Using Components
+Once imported, you can use the component as an HTML-like tag:
+```HTML
+<Logo />
+```
+
+This will render the component inside your +page.svelte or +layout.svelte file.
