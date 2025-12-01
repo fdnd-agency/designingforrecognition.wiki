@@ -22,6 +22,8 @@
 | `--accent-secondary`|<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/caa03c2d-9f72-4905-b5e2-aff523bdb47a" />|<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/6418aa76-48c5-4772-9c6b-efc4c07b95fa" />|<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/a96a3a96-3f36-44f9-832e-6425bfca9493" />|<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/eefd0872-e050-4cda-93e0-bfffd6f999ac" />|<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/afa95a2f-088f-4a3e-bad0-87a1f354488f" />|
 
 
+[Live demo on CodePen](https://codepen.io/vrsh/pen/emZVWQw)
+
 
 
 
@@ -55,6 +57,10 @@ You can use the original colors anywhere by referencing their custom property na
 | --light-2   | Even lighter |
 
 You can see an example of how it’s used in practice in [this component](https://github.com/fdnd-agency/designingforrecognition/blob/dev/src/lib/components/ProjectCard.svelte).
+
+
+
+
 
 
 ## Typography
@@ -101,6 +107,10 @@ font-style: italic;
 ```
 
 
+
+
+
+
 ## Components - Atomic Design
 In this project, we work with components following the principles of [Atomic Design](https://atomicdesign.bradfrost.com/chapter-2/).  
 We make use of **atoms**, **molecules**, and **organisms**.
@@ -135,6 +145,8 @@ Examples:
 - Project card  
 - Filter section  
 - Header section  
+
+
 
 
 
