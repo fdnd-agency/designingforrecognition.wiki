@@ -42,7 +42,7 @@ https://civicinteractiondesign.com/
 
 * Viresh
 * Inez
-* Mikiyaz
+* Mikiyas
 
 [repository](...)  
 [live site](...) 
