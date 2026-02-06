@@ -25,26 +25,23 @@ https://civicinteractiondesign.com/
 
 ## Studentenwerk
 
-**Sprint 2: The Client**  
+**Sprint 5: Fix The Flow**  
+
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
-| Angel |	[repository](https://github.com/Angelaaliyah12/the-client-website)  |	[live site](https://angelaaliyah12.github.io/the-client-website/) |
-| Oumaima |	[repository](https://github.com/meemo99/the-client-website)  |	[live site](https://meemo99.github.io/the-client-website/) |
-| Roxy |	[repository](https://github.com/Rox-Codelabs/the-client-website)  |	[live site](https://rox-codelabs.github.io/the-client-website/) |
-| Chama |	[repository](https://github.com/Chewsy/the-client-website)  |	[live site](https://chewsy.github.io/the-client-website/) |
-| Ke |	[repository](https://github.com/KeBiemen/the-client-website)  |	[live site](https://kebiemen.github.io/the-client-website/) |
-| Ayoub |	[repository](https://github.com/Ayoubkh1/the-client-website)  |	[Design](...) |
-| Khouloud |	[repository](https://github.com/KhouAm/the-client-website)  |	[live site](https://khouam.github.io/the-client-website/) |
-| Luka |	[repository](...)  |	[live site](...) |
+| Angel |	[repository](https://github.com/Angelaaliyah12/fix-the-flow-interactive-website)  |	[live site](https://angelaaliyah12.github.io/fix-the-flow-interactive-website/) |
+| Oumaima |	[repository](https://github.com/meemo99/fix-the-flow-interactive-website)  |	[live site](https://meemo99.github.io/fix-the-flow-interactive-website) |
+| Roxy |	[repository](https://github.com/Rox-Codelabs/fix-the-flow-interactive-website)  |	[live site](https://rox-codelabs.github.io/fix-the-flow-interactive-website/) |
+| Chama |	[repository](https://github.com/Chewsy/fix-the-flow-interactive-website)  |	[live site](https://chewsy.github.io/fix-the-flow-interactive-website) |
+| Ke |	[repository](https://github.com/KeBiemen/fix-the-flow-interactive-website)  |	[live site](https://kebiemen.github.io/fix-the-flow-interactive-website) |
+| Khouloud |	[repository](https://github.com/KhouAm/fix-the-flow-interactive-website)  |	[live site](https://khouam.github.io/fix-the-flow-interactive-website) |
 
-**Sprint 14: Lose Your Head**  
+**Sprint 18: Release Candidate**  
 
 * Viresh
-* Inez
 * Mikiyas
 
-[repository](...)  
 [live site](...) 
 
  
