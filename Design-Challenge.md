@@ -32,7 +32,7 @@ https://civicinteractiondesign.com/
 | :--------------- | :--------------- | :--------------- |
 | Angel |	[repository](https://github.com/Angelaaliyah12/fix-the-flow-interactive-website)  |	[live site](https://angelaaliyah12.github.io/fix-the-flow-interactive-website/) |
 | Oumaima |	[repository](https://github.com/meemo99/fix-the-flow-interactive-website)  |	[live site](https://meemo99.github.io/fix-the-flow-interactive-website) |
-| Roxy |	[repository](https://github.com/Rox-Codelabs/fix-the-flow-interactive-website)  |	[live site](https://rox-codelabs.github.io/fix-the-flow-interactive-website/) |
+| Roxy |	[repository](https://github.com/Rox-Codelabs/fix-the-flow-interactive-website)  |	[live site](https://roxyfokker.github.io/fix-the-flow-interactive-website/) |
 | Chama |	[repository](https://github.com/Chewsy/fix-the-flow-interactive-website)  |	[live site](https://chewsy.github.io/fix-the-flow-interactive-website) |
 | Ke |	[repository](https://github.com/KeBiemen/fix-the-flow-interactive-website)  |	[live site](https://kebiemen.github.io/fix-the-flow-interactive-website) |
 | Khouloud |	[repository](https://github.com/KhouAm/fix-the-flow-interactive-website)  |	[live site](https://khouam.github.io/fix-the-flow-interactive-website) |
